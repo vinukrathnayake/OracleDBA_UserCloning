@@ -1,4 +1,4 @@
-# User-Clone-Oracle
+# SQLPLUS User Cloning Script
 
 ## What does the script do ?
 This script creates the user based on the priviledges of an existing user in three simple inputs reducing the time to replicate an user by 80% using SQLPLUS.
